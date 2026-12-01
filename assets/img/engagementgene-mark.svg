@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="80.5 453 57.5 51" role="img" aria-label="EngagementGene logo">
+  <g fill="none" stroke="#C99A45" stroke-width="1.7" stroke-linejoin="round">
+    <path d="M93.08 471.40 L109.76 468.24 L118.82 480.26 L111.19 495.42 L94.51 498.58 L85.46 486.56 Z"/>
+    <path d="M107.05 461.28 L123.73 458.13 L132.78 470.15 L125.16 485.31 L108.48 488.47 L99.42 476.44 Z"/>
+  </g>
+  <g fill="#fff" stroke="#C99A45" stroke-width="1.6">
+    <circle cx="93.08" cy="471.40" r="3.1"/><circle cx="109.76" cy="468.24" r="3.1"/><circle cx="118.82" cy="480.26" r="3.1"/>
+    <circle cx="111.19" cy="495.42" r="3.1"/><circle cx="94.51" cy="498.58" r="3.1"/><circle cx="85.46" cy="486.56" r="3.1"/>
+    <circle cx="107.05" cy="461.28" r="3.1"/><circle cx="123.73" cy="458.13" r="3.1"/><circle cx="132.78" cy="470.15" r="3.1"/>
+    <circle cx="125.16" cy="485.31" r="3.1"/><circle cx="108.48" cy="488.47" r="3.1"/><circle cx="99.42" cy="476.44" r="3.1"/>
+  </g>
+</svg>

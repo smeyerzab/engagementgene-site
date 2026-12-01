@@ -1,0 +1,159 @@
+/* EngagementGene skin: gold, crimson and purple sampled from the 2022 niche-fit video
+   (#CBA04A, #A51027, #563A78), slab-serif headings and condensed red bands as in the video. */
+:root {
+  --gold: #CBA04A;
+  --gold-ink: #85611A;
+  --crimson: #A51027;
+  --purple: #563A78;
+
+  --bg: #FBF9F5;
+  --surface: #FFFFFF;
+  --surface-2: #F8F5EF;
+  --surface-alt: #F3EEE5;
+  --ink: #221C27;
+  --ink-2: #554E5C;
+  --ink-3: #6E6775;
+  --heading: #221C27;
+  --line: #E8E1D6;
+  --line-strong: #CEC4B5;
+  --track: #F0EBE2;
+
+  --accent: #CBA04A;
+  --accent-ink: #85611A;
+  --accent-soft: #F8EFDC;
+  --accent-soft-line: #E8D3A6;
+  --on-accent: #221C27;
+  --focus: #563A78;
+
+  --cta: #A51027;
+  --cta-hover: #8A0B1F;
+  --cta-ink: #FFFFFF;
+
+  --hero-bg: #FFFFFF;
+  --hero-ink: #221C27;
+  --hero-ink-2: #554E5C;
+  --hero-heading: #221C27;
+  --input-bg: #FFFFFF;
+  --input-line: #CEC4B5;
+  --input-ink: #221C27;
+
+  --topbar-bg: rgba(255, 255, 255, .95);
+  --topbar-line: #EDE7DD;
+  --topbar-ink: #221C27;
+
+  --chrome-bg: #EDEBEA;
+  --chrome-ink: #221C27;
+  --note-bg: #F1ECF7;
+  --note-ink: #432C61;
+  --step-bg: #A51027;
+  --step-ink: #FFFFFF;
+  --avatar-bg: #563A78;
+  --avatar-ink: #F2DDAE;
+  --bar: #563A78;
+  --plan-2: #563A78;
+  --plan-3: #A51027;
+
+  --final-bg: #563A78;
+  --final-ink: #EFE8F6;
+  --final-ink-2: #D6CBE3;
+  --final-heading: #FFFFFF;
+  --footer-bg: #2C1D3F;
+  --footer-ink: #C2B5D3;
+
+  --old-1: #E8E1D6; --old-2: #DCD3C5; --old-3: #CEC4B5; --old-4: #BFB3A2;
+  --old-ink: #554E5C; --old-ink-strong: #3B3441;
+  --new-1: #A51027; --new-2: #C2475A; --new-3: #DC8B97; --new-ink: #FFFFFF; --new-pin: #563A78;
+
+  --sev-1: #A51027; --sev-2: #D2693A; --sev-3: #CBA04A; --sev-4: #9C88BC; --sev-5: #563A78;
+  --gap-wide-bg: #F8DEE2; --gap-wide-ink: #8A0B1F;
+  --gap-mid-bg: #F8EFDC; --gap-mid-ink: #74540F;
+  --gap-ok-bg: #ECE6F4; --gap-ok-ink: #48306A;
+
+  --font-display: "Bitter", Georgia, serif;
+  --font-band: "Oswald", "Arial Narrow", Arial, sans-serif;
+  --font-body: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --display-weight: 700;
+  --display-tracking: -0.01em;
+  --quote-weight: 500;
+  --radius-btn: 4px;
+  --radius-card: 6px;
+}
+
+body { font-size: 1.09rem; }
+
+/* Wordmark: ENGAGEMENT in ink, GENE in grey, as in the video and prototype header */
+.wordmark { font-family: var(--font-display); font-weight: 700; font-size: 1.1875rem; letter-spacing: .01em; line-height: 1; color: var(--ink); }
+.wordmark span { color: #7B7480; }
+.wordmark-sm { font-size: .9375rem; }
+
+/* Red band labels, as used throughout the video */
+.band, .kicker {
+  display: inline-block;
+  padding: 5px 12px 4px;
+  background: var(--crimson); color: #fff;
+  font-family: var(--font-band); font-weight: 500; font-size: .875rem; letter-spacing: .06em; text-transform: uppercase; line-height: 1.3;
+}
+.kicker { margin-bottom: 16px; }
+.hero-kicker { max-width: 100%; }
+
+/* Hero: white with the video's purple and gold diagonals */
+.hero::before, .hero::after { content: ""; position: absolute; pointer-events: none; }
+.hero::before { top: 0; right: 0; width: min(46vw, 620px); height: 76%; background: var(--purple); clip-path: polygon(38% 0, 100% 0, 100% 100%); }
+/* Gold corner stays inside the left gutter so it never sits under text */
+.hero::after { left: 0; bottom: 0; width: max(0px, calc((100vw - 1160px) / 2 - 20px)); height: 46%; background: var(--gold); clip-path: polygon(0 0, 0 100%, 100% 100%); opacity: .9; }
+@media (max-width: 999px) { .hero::before, .hero::after { display: none; } .hero { border-top: 6px solid var(--purple); } }
+.hero h1 { max-width: 15ch; }
+.hero h1 .gold { color: var(--gold-ink); }
+.hero .subline { color: var(--crimson); }
+.hero .form-status { color: var(--purple); }
+.final .form-status { color: #F2DDAE; }
+.final .btn { background: var(--gold); color: #221C27; }
+.final .btn:hover { background: #D8B160; }
+.final .notify input[type="email"] { border-color: #fff; }
+
+.section-head h2 .gold { color: var(--gold-ink); }
+.stake .num { color: var(--crimson); }
+.stat b { color: var(--purple); }
+.quote blockquote::before { color: var(--gold); }
+
+/* ---------- Engagement "gene" readout (hero visual) ---------- */
+.gene { padding: 12px 10px 4px; }
+.gene svg { width: 100%; height: auto; overflow: visible; }
+.gene .strand { stroke: var(--line-strong); stroke-width: 2; }
+.gene .bar-m, .gene .bar-e { transform-box: fill-box; transition: transform .6s var(--ease) var(--d, 0ms); }
+.gene .bar-m { fill: var(--purple); transform-origin: 50% 100%; transform: scaleY(0); }
+.gene .bar-e { fill: var(--gold); transform-origin: 50% 0; transform: scaleY(0); }
+.is-filled .gene .bar-m, .is-filled .gene .bar-e { transform: scaleY(1); }
+.gene .node { fill: #fff; stroke: var(--gold); stroke-width: 2; transition: fill .2s, stroke .2s; }
+.gene .col.gap .node { stroke: var(--crimson); }
+.gene .col.wide .node { fill: var(--crimson); stroke: var(--crimson); }
+.gene .hit { fill: transparent; }
+.gene .col { cursor: pointer; outline: none; }
+.gene .col:hover .hit { fill: rgba(203, 160, 74, .08); }
+.gene .col[aria-pressed="true"] .hit { fill: rgba(203, 160, 74, .18); }
+.gene .col:focus-visible .hit { stroke: var(--purple); stroke-width: 2; }
+.gene .idx { font-family: var(--font-mono); font-size: 10px; fill: var(--ink-3); text-anchor: middle; }
+.gene .col[aria-pressed="true"] .idx { fill: var(--ink); font-weight: 600; }
+.gene .lane { font-family: var(--font-band); font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; }
+.gene .lane-m { fill: var(--purple); }
+.gene .lane-e { fill: var(--gold-ink); }
+
+/* Demo chrome echoes the prototype's grey header with the gold tagline */
+.demo-chrome .demo-tag { color: var(--gold-ink); opacity: 1; font-family: var(--font-band); font-size: .8125rem; letter-spacing: .05em; }
+.demo-steps li.is-current { border-bottom-color: var(--crimson); }
+.demo-steps li.is-current .n { background: var(--crimson); border-color: var(--crimson); color: #fff; }
+.result-head { border-bottom-color: var(--purple); }
+
+.steps li::before { border-radius: 2px; font-family: var(--font-band); font-size: 1rem; }
+.steps h3 { color: var(--gold-ink); }
+
+/* Final page */
+:root { --assess-line: #DCD0EA; --assess-bg: #F6F2FA; --assess-ink: #48306A; --outcome: var(--crimson); }
+.gene .idx-label { font-family: var(--font-band); font-size: 9.5px; letter-spacing: .05em; text-transform: uppercase; }
+.hero h1 { max-width: 22ch; }
+.hero h1 { max-width: 30ch; }
+
+/* Caption above the hero visual */
+.viz-caption { margin: 0 0 10px; font-family: var(--font-band, var(--font-body)); font-size: .875rem; letter-spacing: .05em; text-transform: uppercase; color: var(--purple); }
+@media (min-width: 1000px) { .viz-caption { display: inline-block; padding: 4px 10px; background: #fff; } }
