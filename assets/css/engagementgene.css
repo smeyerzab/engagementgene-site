@@ -157,3 +157,6 @@ body { font-size: 1.09rem; }
 /* Caption above the hero visual */
 .viz-caption { margin: 0 0 10px; font-family: var(--font-band, var(--font-body)); font-size: .875rem; letter-spacing: .05em; text-transform: uppercase; color: var(--purple); }
 @media (min-width: 1000px) { .viz-caption { display: inline-block; padding: 4px 10px; background: #fff; } }
+
+/* Hero CTA: one inch (96px) of space above the form */
+.hero .notify { margin-top: 96px; }
